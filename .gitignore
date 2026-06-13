@@ -1,0 +1,26 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments and Virtual Envs
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# Databases and Local Storage fallbacks
+slack_knowledge_base.db
+qdrant_data/
+
+# Temporary uploads and text caches
+temp_uploads/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
